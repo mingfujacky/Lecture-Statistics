@@ -194,8 +194,8 @@ Scores: 5, 8, 5, 4, 6, 7, 8, 8, 3, 6 · $n = 10$ · $\bar{x} = 60 / 10 = 6$
 
 | Question | Use | Divide by | Excel | Python |
 | :--- | :--- | :---: | :--- | :--- |
-| Are these data a **sample** used to estimate a population? | $s$, $s^2$ | $n - 1$ | `STDEV.S`, `VAR.S` | `st.stdev`, `st.variance` |
-| Are these data the **entire population**? | $\sigma$, $\sigma^2$ | $N$ | `STDEV.P`, `VAR.P` | `st.pstdev`, `st.pvariance` |
+| Are these data a **sample** used to estimate a population? | $s$, $s^2$ | $n - 1$ | `STDEV.S`, `VAR.S` | `s.std()`, `s.var()` |
+| Are these data the **entire population**? | $\sigma$, $\sigma^2$ | $N$ | `STDEV.P`, `VAR.P` | `s.std(ddof=0)`, `s.var(ddof=0)` |
 
 </div>
 
@@ -311,22 +311,22 @@ Sheet **Data**: `Wafer_ID`, `Tool_A_nm` (column B), `Tool_B_nm` (column C), rows
 </div>
 
 # Python Lab
-```python
-import csv
-import statistics as st
+[Open Notebook in Colab (ch03_lab.ipynb)](https://colab.research.google.com/github/mingfujacky/Lecture-Statistics/blob/main/asset/notebook/ch03_lab.ipynb)
 
-with open("data/ch03_lab.csv", newline="") as f:
-    rows = list(csv.DictReader(f))
+```python
+import pandas as pd
+
+df = pd.read_excel("asset/data/ch03_lab.xlsx", sheet_name="Data")
 
 for col in ["Tool_A_nm", "Tool_B_nm"]:
-    x = [float(r[col]) for r in rows]
+    s = df[col]
     print(col)
-    print(f"  n = {len(x)}, mean = {st.mean(x):.2f}")
-    print(f"  Range = {max(x) - min(x):.1f}")
-    print(f"  Sample SD (s)      = {st.stdev(x):.2f}")
-    print(f"  Population SD      = {st.pstdev(x):.2f}")
-    print(f"  Sample var (s^2)   = {st.variance(x):.2f}")
-    print(f"  Population var     = {st.pvariance(x):.2f}")
+    print(f"  n = {len(s)}, mean = {s.mean():.2f}")
+    print(f"  Range = {s.max() - s.min():.1f}")
+    print(f"  Sample SD (s)      = {s.std():.2f}")          # ddof=1 (default) -> Sample SD (s)
+    print(f"  Population SD      = {s.std(ddof=0):.2f}")    # Population SD
+    print(f"  Sample var (s^2)   = {s.var():.2f}")          # Sample var (s^2)
+    print(f"  Population var     = {s.var(ddof=0):.2f}")    # Population var
 ```
 
 # Self-Assessment
