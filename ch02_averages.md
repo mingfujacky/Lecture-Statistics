@@ -305,29 +305,8 @@ Notes: Alternatives to calculate Q1 and Q3
 # Python Lab
 [Open Notebook in Colab (ch02_lab.ipynb)](https://colab.research.google.com/github/mingfujacky/Lecture-Statistics/blob/main/asset/notebook/ch02_lab.ipynb)
 
-<div class="fitter">
+[Open Notebook in VSCode (ch02_lab.ipynb)](asset/notebook/ch02_lab.ipynb)
 
-```python
-import pandas as pd
-import numpy as np
-df = pd.read_excel("asset/data/ch02_lab.xlsx", sheet_name="etch_time", usecols="A:B", nrows=11)
-t = df["Etch_Time (sec)"]
-print(f"n = {len(t)}")
-print(f"Mean   = {t.mean():.1f}")
-print(f"Median = {t.median():.1f}")
-print(f"Modes  = {t.mode().tolist()}")
-q1, q3 = t.quantile([0.25, 0.75])                        # = QUARTILE.INC
-e1, e3 = np.quantile(t, [0.25, 0.75], method="weibull")  # = QUARTILE.EXC
-iqr = q3 - q1
-print(f"Q1, Q3 (INC) = {q1:.1f}, {q3:.1f}")
-print(f"Q1, Q3 (EXC) = {e1:.1f}, {e3:.1f}")
-print(f"IQR = {iqr:.1f}; upper fence = {q3 + 1.5 * iqr:.1f}")
-pilots = pd.read_excel("asset/data/ch02_lab.xlsx", sheet_name="pilot_flying_test", nrows=8)
-w_mean = (pilots["Socre"] * pilots["Frequence"]).sum() / pilots["Frequence"].sum()
-print(f"Weighted mean (pilots) = {w_mean:.1f}")
-```
-
-</div>
 
 # Self-Assessment
 
