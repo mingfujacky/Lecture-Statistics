@@ -326,7 +326,6 @@ print(f"IQR = {iqr:.1f}; upper fence = {q3 + 1.5 * iqr:.1f}")
 values = [97, 94, 92, 91, 90, 89, 78, 60]   # pilot scores
 freq   = [4, 11, 12, 21, 30, 12, 9, 1]      # how often each score occurs
 print(f"Weighted mean (pilots) = {np.average(values, weights=freq):.1f}")
-
 ```
 
 # Self-Assessment

@@ -49,10 +49,16 @@ style: |
 ---
 
 # CH01: Introduction to Statistics
-- 我們在一生當中，常常需要根據不完整的資訊做決定....
-- Statistics is the discipline of collecting, organizing, presenting, analyzing, and drawing inferences (推論) from data, with the core goal of making evidence-based decisions under uncertainty (不確定性).
-  - **Descriptive statistics (描述統計)**: organize and describe the characteristics of a collection of data (e.g., mean, median, mode, standard deviation, graphs)
-  - **Inferential statistics (推論統計)**: make inferences and predictions about a population based on a sample (e.g., hypothesis testing, confidence intervals, regression analysis)
+> 我們在一生當中，常常需要根據不完整的資訊做決定, 而統計學的特點在於，它可以把不確定的程度量化，用精確的方式來表達。
+> Statistics is the discipline of collecting, organizing, analyzing, and drawing inferences (推論) from data, built on 3 core pillars:
+
+| Pillar | What It Does | Examples |
+| :--- | :--- | :--- |
+| **Descriptive Statistics** (描述統計) | Organize and summarize the data we have | Mean, median, mode, SD, graphs |
+| **Probability** (機率) | Quantify uncertainty; bridge sample and population | Distributions, sampling variability |
+| **Inferential Statistics** (推論統計) | Draw conclusions about a population from a sample | Confidence intervals, hypothesis testing, regression |
+
+
 
 # The Joy of Stats
 Hans Rosling (BBC): data can tell a story and change minds
