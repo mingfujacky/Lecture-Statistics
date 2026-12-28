@@ -83,7 +83,7 @@ style: |
 
 - Explain what an **average (平均)** is, and compute 3 common averages: mean, median, and mode
 - Identify the **scale of measurement (測量尺度)**: nominal (名目尺度), ordinal (次序尺度), interval (等距尺度), or ratio (等比尺度)
-- Introduce **stem-and-leaf diagram (幹葉圖)** that shows the shape of the data and keeps every value
+- Introduce **stem-and-leaf diagram (莖葉圖)** that shows the shape of the data and keeps every value
 - Compute the **interquartile range (IQR) (四分位距)** and flag outliers
 
 </div>
@@ -156,7 +156,7 @@ $$
 </div>
 
 
-# Stem-and-Leaf Diagram (幹葉圖)
+# Stem-and-Leaf Diagram (莖葉圖)
 <div class="fit">
 
 > Stem-and-leaf diagram splits each number into a stem (leading digits) and a leaf (last digit).
@@ -208,7 +208,7 @@ The **median** is the middle value after **sorting**: 50% of values are above it
 ![h:300px](asset/image/ch02/income_mean_vs_median.png)
 
 > Mean = 57,089; Median = 37,668 → 57,089 is higher than 4 of the 5 incomes
-> Not typical becuase 135,456 is an outlier (離群值)
+> Not typical because 135,456 is an outlier (離群值)
 
 > Mean is the middle of the values; Median is the middle of the positions.
 > Outliers move the mean, not the median
@@ -261,7 +261,7 @@ The **mode** is the value that occurs most often.
 
 
 # Scales of Measurement (測量尺度)
-Nominal (名義), Ordinal (次序), Interval (等距), Ratio (比率)
+Nominal (名目尺度), Ordinal (次序尺度), Interval (等距尺度), Ratio (等比尺度)
 
 | Scale | Meaning | Semiconductor example | Average |
 | :--- | :--- | :--- | :--- |
@@ -278,7 +278,7 @@ Nominal (名義), Ordinal (次序), Interval (等距), Ratio (比率)
 
 
 # Semiconductor Case: Etch Time Outlier
-Etch time (seconds) of **11 wafers** (`asset/data/ch02_etch_time.csv`):
+Etch time (seconds) of **11 wafers**:
 
 | Wafer | W01 | W02 | W03 | W04 | W05 | W06 | W07 | W08 | W09 | W10 | W11 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -288,124 +288,52 @@ Etch time (seconds) of **11 wafers** (`asset/data/ch02_etch_time.csv`):
 
 - Mean = 504 / 11 = 45.82, Median = 43, Modes = 42 and 43 (bimodal)
 - Identify outlier: W11 (75) is far above the rest of the data.
-- Remove outlier W11: Mean = 429 / 10 = 42.9, Median 43
+- Remove outlier W11: Mean = 429 / 10 = 42.9, Median = 43
 
-# Hands-On Lab: Excel
-[ch02_lab.xlsx](asset/data/ch02_lab.xlsx)
+# Excel Lab
+[Download Excel Lab File (ch02_lab.xlsx)](https://github.com/mingfujacky/Lecture-Statistics/raw/main/asset/data/ch02_lab.xlsx)
 
+Notes: Alternatives to calculate Q1 and Q3
+- 手算切半法：先找中位數，再把資料切兩半，分別求下半部與上半部的中位數當作 Q1、Q3
+- Inclusive 內插法:  k = 1 + p * (n−1)：Excel `QUARTILE.INC`、Python NumPy
+- Exclusive 內插法:  k = p * (n+1)    ：Excel `QUARTILE.EXC`、SPSS、Minitab
+  - n：資料的總筆數（sample size）
+  - p：目標的百分位比例, Q1 -> p = 0.25, Q3 -> p = 0.75
+> 小樣本時不同算法確實可能差一點點，但樣本數變大後都會收斂到幾乎相同。
+> 所以實務與考試上沒有「唯一標準答案公式」，只要事先約定好方法並前後一致就可以了。
 
-<div class="fitter">
-
-Open `asset/data/ch02_etch_time.csv`: **A** = `Wafer_ID`, **B** = `Etch_Time_sec`; data in rows **2–12**.
-
-- Mean, median, count: `=AVERAGE(B2:B12)` · `=MEDIAN(B2:B12)` · `=COUNT(B2:B12)`
-- Mode, one value: `=MODE.SNGL(B2:B12)` · all modes: `=MODE.MULT(B2:B12)`
-- Weighted mean, pilots (scores `E2:E9`, frequencies `F2:F9`): `=SUMPRODUCT(E2:E9,F2:F9)/SUM(F2:F9)`
-- Weighted mean, lots (yields `E14:E16`, sizes `F14:F16`): `=SUMPRODUCT(E14:E16,F14:F16)/SUM(F14:F16)`
-- Quartiles: `=QUARTILE.INC(B2:B12,1)` and `=QUARTILE.INC(B2:B12,3)` · compare `=QUARTILE.EXC(B2:B12,1)` and `=QUARTILE.EXC(B2:B12,3)`
-- IQR: `=QUARTILE.INC(B2:B12,3)-QUARTILE.INC(B2:B12,1)` · upper fence: `=QUARTILE.INC(B2:B12,3)+1.5*(QUARTILE.INC(B2:B12,3)-QUARTILE.INC(B2:B12,1))`
-
-**All modes:** type `MODE.MULT` in the top cell of a 2-cell range. Microsoft 365 spills both values; in older Excel, select both cells and press **Ctrl+Shift+Enter**.
-
-</div>
-
-
-# Lab: Expected Results (Check Your Work)
-
-<div class="dense">
-
-<div class="grid">
-<div>
-
-| Etch time | Expected |
-| :--- | :---: |
-| Count $n$ | 11 |
-| Mean | 45.82 s |
-| Median | 43 s |
-| `MODE.SNGL` | 42 **or** 43 s |
-| `MODE.MULT` | 42 s **and** 43 s |
-
-</div>
-<div>
-
-| Weighted mean | Expected |
-| :--- | :---: |
-| Pilots | 89.67 |
-| Lot yield, weighted | 87% |
-| Lot yield, unweighted `=AVERAGE(E14:E16)` | 90% |
-
-| Quartiles and IQR | Expected |
-| :--- | :---: |
-| `QUARTILE.INC` $Q_1$, $Q_3$ | 42 s, 44 s |
-| `QUARTILE.EXC` $Q_1$, $Q_3$ | 42 s, 44 s |
-| IQR = $Q_3 - Q_1$ | 2 s |
-| Upper fence $Q_3 + 1.5 \times$ IQR | 47 s |
-
-`MODE.SNGL` returns only **one** of the two modes.
-
-</div>
-</div>
-
-**Discuss:** If `MODE.SNGL` shows only 42, is the data unimodal? How can you check?
-
-</div>
-
-
-# Optional Python Lab
-<div class="grid">
-<div>
-
-~~~python
+# Python Lab
+```python
 import csv
 import statistics as st
 import numpy as np
 
 with open("data/ch02_lab.csv", newline="") as f:
-    t = [int(row["Etch_Time_sec"]) for row in csv.DictReader(f)]
+    t = [int(row["Etch_Time"]) for row in csv.DictReader(f)]
 
 print(f"n = {len(t)}")
-print(f"Mean   = {st.mean(t):.2f} s")
-print(f"Median = {st.median(t):.1f} s")
+print(f"Mean   = {st.mean(t):.1f}")
+print(f"Median = {st.median(t):.1f}")
 print(f"Modes  = {st.multimode(t)}")
 
 q1, q2, q3 = st.quantiles(t, n=4, method="inclusive")   # = QUARTILE.INC
 e1, e2, e3 = st.quantiles(t, n=4, method="exclusive")   # = QUARTILE.EXC
 iqr = q3 - q1
-print(f"Q1, Q3 (INC) = {q1:.1f}, {q3:.1f} s")
-print(f"Q1, Q3 (EXC) = {e1:.1f}, {e3:.1f} s")
-print(f"IQR = {iqr:.1f} s; upper fence = {q3 + 1.5 * iqr:.1f} s")
+print(f"Q1, Q3 (INC) = {q1:.1f}, {q3:.1f}")
+print(f"Q1, Q3 (EXC) = {e1:.1f}, {e3:.1f}")
+print(f"IQR = {iqr:.1f}; upper fence = {q3 + 1.5 * iqr:.1f}")
 
 values = [97, 94, 92, 91, 90, 89, 78, 60]   # pilot scores
 freq   = [4, 11, 12, 21, 30, 12, 9, 1]      # how often each score occurs
-print(f"Weighted mean (pilots) = {np.average(values, weights=freq):.2f}")
-~~~
+print(f"Weighted mean (pilots) = {np.average(values, weights=freq):.1f}")
 
-</div>
-<div>
-
-**Output:**
-~~~text
-n = 11
-Mean   = 45.82 s
-Median = 43.0 s
-Modes  = [42, 43]
-Q1, Q3 (INC) = 42.0, 44.0 s
-Q1, Q3 (EXC) = 42.0, 44.0 s
-IQR = 2.0 s; upper fence = 47.0 s
-Weighted mean (pilots) = 89.67
-~~~
-
-- Run from the course folder so `data/ch02_etch_time.csv` is found
-- `st.multimode` returns **all** modes, like `MODE.MULT`
-
-</div>
-</div>
+```
 
 # Self-Assessment
 
 <div class="fit">
 
-**Q1.** Compute the mean of the class sizes 18, 21, 24, 23, 22, 24, 25. Then show that the deviations from the mean add up to (about) zero.
+**Q1.** Compute the mean of the class sizes 18, 21, 24, 23, 22, 24, 25.
 
 **Q2.** Find the median of each data set:
 (a) Rehabilitation days: 43, 34, 32, 12, 51, 6, 27
@@ -422,9 +350,6 @@ Weighted mean (pilots) = 89.67
 
 # Answer Key & Explanations (Q1–Q2)
 **Q1.** Sum = 157, $n$ = 7 → mean = 157 / 7 = **22.43**.
-Deviations: −4.43, −1.43, +1.57, +0.57, −0.43, +1.57, +2.57.
-Below the mean: −4.43 − 1.43 − 0.43 = **−6.29**; above: 1.57 + 0.57 + 1.57 + 2.57 = **+6.28**.
-They cancel to about **0** (the 0.01 gap is rounding, because 22.43 is rounded).
 
 **Q2.** (a) Sorted: 6, 12, 27, **32**, 34, 43, 51 → $n$ = 7 (odd) → median = **32 days**.
 (b) $n$ = 6 (even), already sorted → middle two values \$34,500 and \$37,668 → median = (34,500 + 37,668) / 2 = **\$36,084**.
@@ -459,15 +384,11 @@ The empty stems 5 and 6 show a gap before `7 | 5` = 75 s.
 <div class="fit">
 
 - An **average** is one value that represents a group: **mean**, **median**, or **mode**
-- **Mean**: uses every value, balance point (deviations sum to 0), sensitive to outliers; use a **weighted mean** when group sizes differ
+- **Mean**: uses every value, sensitive to outliers; use a **weighted mean** when group sizes differ
 - **Stem-and-leaf diagram**: stem + leaf; shows the shape like a sideways bar chart and keeps every raw value
 - **Median**: middle position after sorting; resistant to outliers
 - **IQR** = $Q_3 - Q_1$: spread of the middle 50%; median + IQR resist outliers; the 1.5 × IQR rule flags outliers
 - **Mode**: most frequent value; the only average for **nominal** data
 - Choose by **scale of measurement** and **outliers**: categories → mode; outliers → median; otherwise → mean
-
-**Week 3 (2027-03-05): Understanding Variability** — range, variance, and standard deviation.
-
-**Bring your laptop** for the hands-on sessions.
 
 </div>

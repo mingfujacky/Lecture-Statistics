@@ -49,6 +49,7 @@ style: |
 ---
 
 # CH01: Introduction to Statistics
+- 我們在一生當中，常常需要根據不完整的資訊做決定....
 - Statistics is the discipline of collecting, organizing, presenting, analyzing, and drawing inferences (推論) from data, with the core goal of making evidence-based decisions under uncertainty (不確定性).
   - **Descriptive statistics (描述統計)**: organize and describe the characteristics of a collection of data (e.g., mean, median, mode, standard deviation, graphs)
   - **Inferential statistics (推論統計)**: make inferences and predictions about a population based on a sample (e.g., hypothesis testing, confidence intervals, regression analysis)
