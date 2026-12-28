@@ -311,23 +311,11 @@ Sheet **Data**: `Wafer_ID`, `Tool_A_nm` (column B), `Tool_B_nm` (column C), rows
 </div>
 
 # Python Lab
+
 [Open Notebook in Colab (ch03_lab.ipynb)](https://colab.research.google.com/github/mingfujacky/Lecture-Statistics/blob/main/asset/notebook/ch03_lab.ipynb)
 
-```python
-import pandas as pd
+[Open Notebook in VS Code (ch03_lab.ipynb)](asset/notebook/ch03_lab.ipynb)
 
-df = pd.read_excel("asset/data/ch03_lab.xlsx", sheet_name="Data")
-
-for col in ["Tool_A_nm", "Tool_B_nm"]:
-    s = df[col]
-    print(col)
-    print(f"  n = {len(s)}, mean = {s.mean():.2f}")
-    print(f"  Range = {s.max() - s.min():.1f}")
-    print(f"  Sample SD (s)      = {s.std():.2f}")          # ddof=1 (default) -> Sample SD (s)
-    print(f"  Population SD      = {s.std(ddof=0):.2f}")    # Population SD
-    print(f"  Sample var (s^2)   = {s.var():.2f}")          # Sample var (s^2)
-    print(f"  Population var     = {s.var(ddof=0):.2f}")    # Population var
-```
 
 # Self-Assessment
 <div class="fit">
@@ -363,7 +351,7 @@ $\sigma$ is smaller because the same sum of squares is divided by $N = 10$ inste
 
 Etch times: **range** changes most (4 → 34 s) and **SD** also jumps (1.20 → 9.74 s); the **IQR** changes least (1.75 → 2 s) because it uses only the middle 50%.
 
-# Summary & Next Week
+# Summary
 <div class="fit">
 
 - **Variability** (spread) complements the average: same mean does not mean same spread
@@ -372,6 +360,5 @@ Etch times: **range** changes most (4 → 34 s) and **SD** also jumps (1.20 → 
 - Deviations sum to 0, so we **square** them; the **square root** returns to the original units
 - **Variance** = SD squared ($s^2$, $\sigma^2$); SD is preferred for reporting because it keeps the original units
 - **IQR** resists outliers; range and SD do not. A **box plot** shows the five-number summary, whiskers, and outliers at a glance
-- **Next week:** visualizing and exploring data
 
 </div>
