@@ -296,22 +296,7 @@ Film thickness (nm), target 100 nm, spec limits **LSL = 95 nm**, **USL = 105 nm*
 # Excel Lab
 [Download Excel Lab File (ch03_lab.xlsx)](https://github.com/mingfujacky/Lecture-Statistics/raw/main/asset/data/ch03_lab.xlsx)
 
-<div class="fit dense">
-
-Sheet **Data**: `Wafer_ID`, `Tool_A_nm` (column B), `Tool_B_nm` (column C), rows 2–11. Sheet **Summary**: worked results plus empty cells for practice.
-
-| Measure | Tool A formula | Tool A | Tool B |
-| :--- | :--- | :---: | :---: |
-| Range | `=MAX(B2:B11)-MIN(B2:B11)` | 2.8 | 16.0 |
-| Sample SD ($s$) | `=STDEV.S(B2:B11)` | 0.96 | 5.10 |
-| Population SD ($\sigma$) | `=STDEV.P(B2:B11)` | 0.91 | 4.84 |
-| Sample variance ($s^2$) | `=VAR.S(B2:B11)` | 0.92 | 26.00 |
-| Population variance ($\sigma^2$) | `=VAR.P(B2:B11)` | 0.83 | 23.40 |
-
-</div>
-
 # Python Lab
-
 [Open Notebook in Colab (ch03_lab.ipynb)](https://colab.research.google.com/github/mingfujacky/Lecture-Statistics/blob/main/asset/notebook/ch03_lab.ipynb)
 
 [Open Notebook in VS Code (ch03_lab.ipynb)](asset/notebook/ch03_lab.ipynb)
