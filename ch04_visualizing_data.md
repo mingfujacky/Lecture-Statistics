@@ -115,6 +115,86 @@ A list of 50 scores is hard to read. A chart shows the **shape**, the **center**
 
 </div>
 
+# Ten Ways to a Great Figure
+
+<div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:12px 28px;">
+<div style="order:1; display:flex; align-items:center; gap:14px; padding:12px 16px; background:#F2F6FA; border-radius:8px;"><div style="flex:0 0 38px; width:38px; height:38px; border-radius:50%; background:#005A8D; color:#FFFFFF; font-weight:700; text-align:center; line-height:38px; font-size:23px;">1</div><div style="font-size:24px; line-height:1.2; color:#111111;"><strong>Minimize chart junk</strong><div style="font-size:21px; line-height:1.2; margin-top:4px;">Remove decoration and 3-D effects.</div></div></div>
+<div style="order:3; display:flex; align-items:center; gap:14px; padding:12px 16px; background:#F2F6FA; border-radius:8px;"><div style="flex:0 0 38px; width:38px; height:38px; border-radius:50%; background:#005A8D; color:#FFFFFF; font-weight:700; text-align:center; line-height:38px; font-size:23px;">2</div><div style="font-size:24px; line-height:1.2; color:#111111;"><strong>Plan before drawing</strong><div style="font-size:21px; line-height:1.2; margin-top:4px;">Sketch the figure before making it.</div></div></div>
+<div style="order:5; display:flex; align-items:center; gap:14px; padding:12px 16px; background:#F2F6FA; border-radius:8px;"><div style="flex:0 0 38px; width:38px; height:38px; border-radius:50%; background:#005A8D; color:#FFFFFF; font-weight:700; text-align:center; line-height:38px; font-size:23px;">3</div><div style="font-size:24px; line-height:1.2; color:#111111;"><strong>Be precise</strong><div style="font-size:21px; line-height:1.2; margin-top:4px;">Say what you mean: no more, no less.</div></div></div>
+<div style="order:7; display:flex; align-items:center; gap:14px; padding:12px 16px; background:#F2F6FA; border-radius:8px;"><div style="flex:0 0 38px; width:38px; height:38px; border-radius:50%; background:#005A8D; color:#FFFFFF; font-weight:700; text-align:center; line-height:38px; font-size:23px;">4</div><div style="font-size:24px; line-height:1.2; color:#111111;"><strong>Label everything</strong><div style="font-size:21px; line-height:1.2; margin-top:4px;">Label titles, axes, and units clearly.</div></div></div>
+<div style="order:9; display:flex; align-items:center; gap:14px; padding:12px 16px; background:#F2F6FA; border-radius:8px;"><div style="flex:0 0 38px; width:38px; height:38px; border-radius:50%; background:#005A8D; color:#FFFFFF; font-weight:700; text-align:center; line-height:38px; font-size:23px;">5</div><div style="font-size:24px; line-height:1.2; color:#111111;"><strong>Communicate one idea</strong><div style="font-size:21px; line-height:1.2; margin-top:4px;">Give each figure a single main message.</div></div></div>
+<div style="order:2; display:flex; align-items:center; gap:14px; padding:12px 16px; background:#F2F6FA; border-radius:8px;"><div style="flex:0 0 38px; width:38px; height:38px; border-radius:50%; background:#005A8D; color:#FFFFFF; font-weight:700; text-align:center; line-height:38px; font-size:23px;">6</div><div style="font-size:24px; line-height:1.2; color:#111111;"><strong>Keep it balanced</strong><div style="font-size:21px; line-height:1.2; margin-top:4px;">Center the title and the axis labels.</div></div></div>
+<div style="order:4; display:flex; align-items:center; gap:14px; padding:12px 16px; background:#F2F6FA; border-radius:8px;"><div style="flex:0 0 38px; width:38px; height:38px; border-radius:50%; background:#005A8D; color:#FFFFFF; font-weight:700; text-align:center; line-height:38px; font-size:23px;">7</div><div style="font-size:24px; line-height:1.2; color:#111111;"><strong>Maintain a consistent scale</strong><div style="font-size:21px; line-height:1.2; margin-top:4px;">Avoid axis proportions that distort data.</div></div></div>
+<div style="order:6; display:flex; align-items:center; gap:14px; padding:12px 16px; background:#F2F6FA; border-radius:8px;"><div style="flex:0 0 38px; width:38px; height:38px; border-radius:50%; background:#005A8D; color:#FFFFFF; font-weight:700; text-align:center; line-height:38px; font-size:23px;">8</div><div style="font-size:24px; line-height:1.2; color:#111111;"><strong>Keep it simple</strong><div style="font-size:21px; line-height:1.2; margin-top:4px;">Keep key details; remove distractions.</div></div></div>
+<div style="order:8; display:flex; align-items:center; gap:14px; padding:12px 16px; background:#F2F6FA; border-radius:8px;"><div style="flex:0 0 38px; width:38px; height:38px; border-radius:50%; background:#005A8D; color:#FFFFFF; font-weight:700; text-align:center; line-height:38px; font-size:23px;">9</div><div style="font-size:24px; line-height:1.2; color:#111111;"><strong>Limit the number of words</strong><div style="font-size:21px; line-height:1.2; margin-top:4px;">Use short labels; explain details in the text.</div></div></div>
+<div style="order:10; display:flex; align-items:center; gap:14px; padding:12px 16px; background:#F2F6FA; border-radius:8px;"><div style="flex:0 0 38px; width:38px; height:38px; border-radius:50%; background:#005A8D; color:#FFFFFF; font-weight:700; text-align:center; line-height:38px; font-size:23px;">10</div><div style="font-size:24px; line-height:1.2; color:#111111;"><strong>Check the final figure</strong><div style="font-size:21px; line-height:1.2; margin-top:4px;">Unclear message? Return to your plan.</div></div></div>
+</div>
+
+# Raw Data: Reading Comprehension Scores
+
+<div class="fit">
+
+**Raw data (原始資料)** are values as recorded, before sorting or grouping.
+
+<div style="display:grid; grid-template-columns:repeat(10, minmax(0, 1fr)); width:100%; box-sizing:border-box; font-size:31px; line-height:1.2; margin:16px 0 20px 0; border:1px solid #AAB6C1;">
+<div style="grid-column: 1 / -1; text-align:center; font-weight:700; padding:8px; background:#E8F1F8; border-bottom:2px solid #0072B2;">Reading comprehension scores</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1; background:#DCEEF8; font-weight:700; text-decoration:underline;">47</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">10</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">31</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">25</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">20</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1; background:#DCEEF8; font-weight:700; text-decoration:underline;">2</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">11</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">31</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">25</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">21</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">44</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">14</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">15</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">26</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">21</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">41</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">14</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">16</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">26</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">21</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">7</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">30</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">17</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">27</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">24</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">6</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">30</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">16</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">29</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">24</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">35</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">32</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">15</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">29</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">23</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">38</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">33</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">19</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">28</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">20</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">35</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">34</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">18</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">29</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">21</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">36</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">32</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">16</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">27</div>
+<div style="text-align:center; padding:5px 0; border:1px solid #AAB6C1;">20</div>
+</div>
+
+- **$n = 50$**: **Min = 2**, **Max = 47** (both highlighted), **Range (全距)** = 47 − 2 = **45**
+- Raw numbers hide the pattern. Next: group the scores into a **frequency distribution**
+
+</div>
+
 # Frequency Distributions (次數分配)
 <div class="fitter dense">
 
@@ -234,6 +314,44 @@ An **ogive** plots **cumulative frequency**. Here each point is placed at the **
 - Particles are the most common defect: **42** of 100
 
 </div>
+</div>
+
+# Column Charts (直條圖)
+<div class="grid">
+<div>
+
+![w:620px](asset/image/ch04/column_chart.png)
+
+</div>
+<div class="fit">
+
+- A **column chart** compares categories using **vertical columns**. The height of each column shows its value
+- Here, each column is the **total** number of discussion responses from 15 students on one day
+- Responses fell from **130** on Monday to **103** on Thursday, then rose to **148** on Friday
+- Across the whole week: **602** responses
+- Keep days in time order, and start the value axis at **0**
+
+<p style="font-size:20px; color:#333333; margin-top:18px;">Source: Salkind (2017), Appendix C, Chapter 4 Data Set 2.</p>
+
+</div>
+</div>
+
+# Column Charts vs. Bar Charts
+<div class="fitter dense">
+
+<div style="text-align:center;">
+
+![w:1140px](asset/image/ch04/column_vs_bar.png)
+
+</div>
+
+| | Column chart (直條圖) | Bar chart (長條圖) |
+| :--- | :--- | :--- |
+| **Orientation** | Vertical columns; compare **heights** | Horizontal bars; compare **lengths** |
+| **Best use** | Short category labels, ordered or discrete periods (Mon to Fri, Lot 1 to Lot 5), or quick height comparison | Long category names (no rotated labels needed), or many categories ranked from highest to lowest |
+
+- **Column and bar charts have gaps** (discrete categories); **histogram bars touch** (continuous intervals)
+
 </div>
 
 # Line Charts (折線圖)
