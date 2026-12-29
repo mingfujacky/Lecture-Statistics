@@ -81,29 +81,22 @@ style: |
 # CH05: Understanding Correlation
 <div class="fit">
 
-- Draw and read a **scatterplot (散布圖)** of paired data
-- Compute and interpret the **Pearson correlation coefficient (皮爾森相關係數)** $r$
-- Read a **correlation matrix (相關矩陣)**; interpret $r^2$, the **coefficient of determination (決定係數)**
-- Explain why **correlation does not imply causation**
-- Compute a **partial correlation (偏相關)**
-- Choose the appropriate correlation coefficient for the types of data
+- Understanding what **correlations** (相關性) are and how they work
+- Computing a simple **correlation coefficient** (相關係數)
+- Interpreting the value of the correlation coefficient
+- Understanding what other types of correlations exist and when they should be used
 
 </div>
 
 # From One Variable to Two
 <div class="fit dense">
 
-| Earlier chapters | This chapter |
-| :--- | :--- |
-| **One variable (單變量)**: center, spread, and shape | **Two variables (雙變量)**: how do they change together? |
-| Example: mean film thickness of 100 nm | Example: do longer deposition times go with thicker films? |
-| Each case: one measurement | Each case: one **pair** of measurements $(X, Y)$ |
-
-- A **correlation coefficient (相關係數)** summarizes the **direction** and **strength** of a relationship
-- The **Pearson product-moment correlation** $r_{XY}$ measures a **linear** relationship between two quantitative variables
-- Its value is always between $-1$ and $+1$
-
-> Correlation describes a **group**: a general tendency, not a rule for every case.
+- One variable describes a single characteristic of a group of data, while two variables allow us to examine relationships between characteristics.
+  - Relationship between age and strength
+  - Relationship between study time and exam scores
+- A **correlation coefficient (相關係數)** is a numerical index that reflects the relationship between two variables to summarize the **direction** and **strength** of a relationship
+- The value of the correlation coefficient is always between $-1.00$ and $+1.00$
+- The **Pearson product-moment correlation** (皮爾森積動差相關係數) $r_{XY}$ measures a **linear** relationship between two quantitative variables X and Y
 
 </div>
 
