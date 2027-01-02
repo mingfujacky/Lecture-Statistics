@@ -115,7 +115,7 @@ style: |
 # Raw Data: Ten Paired Observations
 <div class="fit dense">
 
-Ten participants each provide two scores. **Keep each participant's values together.**
+Ten participants each provide two scores. Keep each participant's values together.
 
 | Participant | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | Sum |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -139,12 +139,12 @@ Ten participants each provide two scores. **Keep each participant's values toget
 </div>
 <div class="fit">
 
-1. Put $X$ on the **horizontal** axis and $Y$ on the **vertical** axis
+1. Put $X$ on the horizontal axis and $Y$ on the vertical axis
 2. Label both axes and choose scales that include all values
-3. Draw **one point for each pair**: $(2, 3)$ goes 2 units across and 3 units up
-4. Look for **direction**, **strength**, **shape**, and **outliers**
+3. Draw one point for each pair: $(2, 3)$ goes 2 units across and 3 units up
+4. Look for direction, strength, shape, and outliers
 
-These points tend to rise from lower left to upper right: a **positive** relationship.
+These points tend to rise from lower left to upper right: a positive relationship.
 
 </div>
 </div>

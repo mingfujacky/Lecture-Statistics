@@ -105,10 +105,11 @@ Averages describe the **center**, but not how far the values **spread out**. Thr
 
 </div>
 
-# Three Measures of Variability
+# Four Measures of Variability
 | Measure | Plain meaning | Uses |
 | :--- | :--- | :--- |
 | Range (全距) | Highest − lowest | Only the two extremes |
+| IQR (四分位距) | Spread of the middle 50% ($Q_3 - Q_1$) | Middle 50% (resistant to outliers) |
 | Standard deviation (標準差) | Average distance from the mean | Every value |
 | Variance (變異數) | Standard deviation squared | Every value |
 

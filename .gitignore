@@ -1,4 +1,20 @@
+# macOS & Office temp files
 .DS_Store
 ._*
 ~$*
 *.tmp
+
+# Instructor solutions & private exam files (do not publish to public repo)
+*_solution.*
+*_solutions.*
+*_answer_key.*
+*_answers.*
+solutions/
+exams_private/
+
+# Python & Jupyter local artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
